@@ -112,7 +112,9 @@ footer { margin: 3.5rem 0 2rem; padding-top: 1rem; border-top: 1px solid var(--l
 @media (max-width: 36rem) {
   .tag { margin-left: 0; }
   .bio p { text-align: left; } /* justified text leaves wide gaps on narrow screens */
-  .intro { flex-direction: column; align-items: flex-start; gap: 1.25rem; margin-top: 1.75rem; }
+  .intro { flex-direction: column; gap: 1.25rem; margin-top: 1.75rem; text-align: center; }
+  .role { text-wrap: balance; }
+  .contact { justify-content: center; gap: 0 .7rem; font-size: .95rem; }
   .intro img { width: 7.5rem; height: 7.5rem; }
   h1 { font-size: 1.8rem; }
   .dated:not(.awards) li { grid-template-columns: 1fr; gap: 0; }
