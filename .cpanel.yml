@@ -8,3 +8,4 @@ deployment:
     - /bin/cp index.html $DEPLOYPATH
     - /bin/cp robots.txt $DEPLOYPATH
     - /bin/cp sitemap.xml $DEPLOYPATH
+    - /bin/cp 404.html $DEPLOYPATH

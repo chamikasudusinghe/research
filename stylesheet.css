@@ -112,7 +112,8 @@ footer { margin: 3.5rem 0 2rem; padding-top: 1rem; border-top: 1px solid var(--l
 #experience .dated li { margin: 1rem 0; }
 @media (max-width: 36rem) {
   .tag { margin-left: 0; }
-  .bio p:not(.where) { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 8 3 3; } /* fewer wide gaps in justified text */
+  .bio p:not(.where) { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 8 3 3; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; } /* fewer wide gaps in justified text */
+  .bio a { -webkit-hyphens: none; hyphens: none; }
   .intro { flex-direction: column; gap: 1.25rem; margin-top: 1.75rem; text-align: center; }
   .contact { justify-content: center; gap: 0 .7rem; font-size: .95rem; }
   .intro img { width: 7.5rem; height: 7.5rem; }
