@@ -1,528 +1,806 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>Chamika Sudusinghe | UIUC Ph.D. Student in Compilers, Systems, and ML</title>
-
-    <!-- Meta Tags for SEO -->
-    <meta name="description" content="Chamika Sudusinghe is a Ph.D. student at UIUC focusing on compilers, machine learning, and systems. His research includes cost modeling, performance optimization, and sparse tensor acceleration.">
-    <meta name="keywords" content="Chamika Sudusinghe, UIUC PhD student, compiler optimization, machine learning for systems, systems for machine learning, sparse tensor programs, data-driven cost models, ADAPT research group, computer architecture, deep learning, performance optimization, NSF GRFP, ICML 2025, COGNATE, network-on-chip security">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="author" content="Chamika Sudusinghe">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="language" content="English">
-    <meta name="revisit-after" content="7 days">
-    <meta name="distribution" content="global">
-    <meta name="rating" content="general">
-    <meta name="theme-color" content="#1772d0">
-    
-    <!-- Additional SEO Meta Tags -->
-    <meta name="google-site-verification" content="your-verification-code">
-    <meta name="msvalidate.01" content="your-bing-verification-code">
-    <meta name="yandex-verification" content="your-yandex-verification-code">
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://chamika.net/research/">
-    
-    <!-- Favicon -->
-    <link rel="icon" href="/images/title.png" type="image/png">
-    <link rel="apple-touch-icon" href="/images/title.png">
-    
-    <!-- Open Graph (for Facebook, LinkedIn) -->
-    <meta property="og:title" content="Chamika Sudusinghe | Ph.D. Student at UIUC - Compiler & ML Research">
-    <meta property="og:description" content="Ph.D. student at UIUC researching compilers, systems and programming languages. Recent work on COGNATE for sparse tensor acceleration and ML for compiler optimization.">
-    <meta property="og:image" content="https://chamika.net/images/chamika.jpeg">
-    <meta property="og:url" content="https://chamika.net/research/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Chamika Sudusinghe Research">
-    <meta property="og:locale" content="en_US">
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
+    <title>Chamika Sudusinghe | Compilers and Machine Learning, UIUC</title>
+    <meta name="description" content="Chamika Sudusinghe is a Ph.D. student at the University of Illinois Urbana-Champaign (UIUC) working on compilers, machine learning, and learned cost models.">
+    <meta name="author" content="Chamika Sudusinghe">
+    <meta name="color-scheme" content="light dark">
+    <link rel="canonical" href="https://chamika2.web.illinois.edu/">
+    <link rel="icon" href="images/title.png" type="image/png">
+    <script>try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script>
+    <link rel="stylesheet" href="stylesheet.css">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Chamika Sudusinghe | Compilers and Machine Learning, UIUC">
+    <meta property="og:description" content="Chamika Sudusinghe is a Ph.D. student at the University of Illinois Urbana-Champaign (UIUC) working on compilers, machine learning, and learned cost models.">
+    <meta property="og:url" content="https://chamika2.web.illinois.edu/">
+    <meta property="og:image" content="https://chamika2.web.illinois.edu/images/chamika.jpeg">
+    <meta property="og:image:alt" content="Portrait of Chamika Sudusinghe">
+    <meta name="twitter:card" content="summary">
     <meta name="twitter:site" content="@chamisudusinghe">
-    <meta name="twitter:creator" content="@chamisudusinghe">
-    <meta name="twitter:title" content="Chamika Sudusinghe | ML for Compilers Researcher">
-    <meta name="twitter:description" content="Compiler optimization and ML for hardware systems. Recent work on COGNATE accepted to ICML 2025.">
-    <meta name="twitter:image" content="https://chamika.net/images/chamika.jpeg">
-    
-    <!-- Structured Data (Schema.org JSON-LD) -->
+
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "Person",
+      "@type": "ProfilePage",
+      "@id": "https://chamika2.web.illinois.edu/#page",
+      "url": "https://chamika2.web.illinois.edu/",
       "name": "Chamika Sudusinghe",
-      "url": "https://chamika.net",
-      "image": "https://chamika.net/images/chamika.jpeg",
+      "dateModified": "2026-12-23",
+      "mainEntity": {
+        "@id": "https://chamika2.web.illinois.edu/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://chamika2.web.illinois.edu/#person",
+      "name": "Chamika Sudusinghe",
+      "url": "https://chamika2.web.illinois.edu/",
+      "image": "https://chamika2.web.illinois.edu/images/chamika.jpeg",
+      "description": "Chamika Sudusinghe is a Ph.D. student at the University of Illinois Urbana-Champaign (UIUC) working on compilers, machine learning, and learned cost models.",
       "jobTitle": "Ph.D. Student",
       "affiliation": {
-        "@type": "Organization",
+        "@type": "CollegeOrUniversity",
         "name": "University of Illinois Urbana-Champaign",
         "url": "https://illinois.edu"
       },
+      "memberOf": {
+        "@type": "ResearchOrganization",
+        "name": "ADAPT@Illinois",
+        "url": "https://adapt.cs.illinois.edu/"
+      },
       "alumniOf": {
-        "@type": "Organization",
+        "@type": "CollegeOrUniversity",
         "name": "University of Moratuwa",
         "url": "https://uom.lk"
       },
-      "worksFor": {
-        "@type": "Organization",
-        "name": "ADAPT @ Illinois",
-        "url": "https://adapt.cs.illinois.edu"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/in/chamikasudusinghe",
-        "https://github.com/chamikasudusinghe",
-        "https://twitter.com/chamisudusinghe",
-        "https://scholar.google.com/citations?user=NxQ9V0kAAAAJ&hl=en",
-        "https://chamika2.web.illinois.edu/"
-      ],
-      "description": "Ph.D. student at UIUC working on compilers, systems for ML, and hardware-aware optimization using machine learning.",
       "knowsAbout": [
-        "Compiler Optimization",
+        "Compilers",
         "Machine Learning",
         "Computer Architecture",
         "Performance Optimization",
-        "Sparse Tensor Programs",
-        "Network-on-Chip Security"
+        "Learned Cost Models",
+        "Sparse Tensor Programs"
       ],
       "award": [
-        "NSF Graduate Research Fellowship (NSF-GRFP)",
-        "Lance Stafford Larson Award",
-        "Upsilon Pi Epsilon Honor Society Award",
-        "Richard E. Merwin Scholarship",
-        "ICT Student of the Year Award (2022)"
+        "George F. McClure Citation of Honor, IEEE-USA (2025)",
+        "MGA Young Professionals Achievement Award, IEEE (2025)",
+        "Larry K. Wilson Regional Student Activities Award, IEEE (2025)",
+        "Young Professional Achievement Award, IEEE Region 4 (2025)",
+        "Graduate Research Fellowship (NSF GRFP), National Science Foundation (2024)",
+        "Outstanding Student Volunteer Award, IEEE Region 10 (2023)",
+        "ICT Student of the Year, Computer Society of Sri Lanka (2022)",
+        "Second Runner-up, ACM SIGBED Student Research Competition, ES Week (2022)",
+        "Lance Stafford Larson Award, IEEE Computer Society (2021)",
+        "Upsilon Pi Epsilon Honor Society Award, IEEE Computer Society (2021)",
+        "Finalist, ACM SIGMICRO Student Research Competition, IEEE/ACM MICRO (2021)",
+        "Outstanding Student Volunteer Award, IEEE Sri Lanka (2021)",
+        "Richard E. Merwin Scholarship, IEEE Computer Society (2020)"
+      ],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=NxQ9V0kAAAAJ",
+        "https://github.com/chamikasudusinghe",
+        "https://www.linkedin.com/in/chamikasudusinghe",
+        "https://twitter.com/chamisudusinghe"
       ]
-    }
-    </script>
-    
-    <!-- Additional Schema for Research Publications -->
-    <script type="application/ld+json">
+    },
     {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Research Publications",
-      "description": "Research publications by Chamika Sudusinghe in compilers, machine learning, and systems",
-      "url": "https://chamika.net/research/",
-      "publisher": {
-        "@type": "Person",
-        "name": "Chamika Sudusinghe"
-      },
-      "mainEntity": [
+      "@type": "ScholarlyArticle",
+      "headline": "TGCache: Reducing Data Movement for Large-Scale Temporal GNN Training",
+      "name": "TGCache: Reducing Data Movement for Large-Scale Temporal GNN Training",
+      "author": [
         {
-          "@type": "ScholarlyArticle",
-          "name": "COGNATE: Acceleration of Sparse Tensor Programs on Emerging Hardware using Transfer Learning",
-          "author": {
-            "@type": "Person",
-            "name": "Chamika Sudusinghe"
-          },
-          "datePublished": "2025",
-          "publisher": "ICML",
-          "url": "https://arxiv.org/abs/2506.00424"
-        }
-      ]
-    }
-    </script>
-    
-    <!-- Breadcrumb Schema Markup -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://chamika.net/"
+          "@type": "Person",
+          "name": "Wanyu Zhao"
         },
         {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Research",
-          "item": "https://chamika.net/research/"
+          "@type": "Person",
+          "name": "Yuhao Ge"
+        },
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Charith Mendis"
         }
-      ]
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "IEEE International Parallel & Distributed Processing Symposium (IPDPS)"
+      },
+      "creativeWorkStatus": "Accepted"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "COBRA: Automatically Exploring the Performance-Precision Tradeoff in 16-bit Floating-point Sparse Matrix-Matrix Multiplication in GPUs",
+      "name": "COBRA: Automatically Exploring the Performance-Precision Tradeoff in 16-bit Floating-point Sparse Matrix-Matrix Multiplication in GPUs",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Damitha Lenadora"
+        },
+        {
+          "@type": "Person",
+          "name": "Taeksang Kim"
+        },
+        {
+          "@type": "Person",
+          "name": "Nikhil Jayakumar"
+        },
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Charith Mendis"
+        }
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "IEEE/ACM International Symposium on Code Generation and Optimization (CGO)"
+      },
+      "creativeWorkStatus": "Accepted"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "CERES: Making Equality Saturation Memory-Scalable",
+      "name": "CERES: Making Equality Saturation Memory-Scalable",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Akash Pardeshi"
+        },
+        {
+          "@type": "Person",
+          "name": "Devansh Jain"
+        },
+        {
+          "@type": "Person",
+          "name": "Saatvik Lochan"
+        },
+        {
+          "@type": "Person",
+          "name": "Mihir Tandon"
+        },
+        {
+          "@type": "Person",
+          "name": "Marco Frigo"
+        },
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Damitha Lenadora"
+        },
+        {
+          "@type": "Person",
+          "name": "Charith Mendis"
+        }
+      ],
+      "datePublished": "2026",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "EGRAPHS Workshop at PLDI 2026"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "GALA: A High Performance Graph Neural Network Acceleration LAnguage and Compiler",
+      "name": "GALA: A High Performance Graph Neural Network Acceleration LAnguage and Compiler",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Damitha Lenadora"
+        },
+        {
+          "@type": "Person",
+          "name": "Nikhil Jayakumar"
+        },
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Charith Mendis"
+        }
+      ],
+      "datePublished": "2025",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Proceedings of the ACM on Programming Languages (OOPSLA)"
+      },
+      "url": "https://doi.org/10.1145/3763113",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1145/3763113"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "COGNATE: Acceleration of Sparse Tensor Programs on Emerging Hardware using Transfer Learning",
+      "name": "COGNATE: Acceleration of Sparse Tensor Programs on Emerging Hardware using Transfer Learning",
+      "author": [
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Gerasimos Gerogiannis"
+        },
+        {
+          "@type": "Person",
+          "name": "Damitha Lenadora"
+        },
+        {
+          "@type": "Person",
+          "name": "Charles Block"
+        },
+        {
+          "@type": "Person",
+          "name": "Josep Torrellas"
+        },
+        {
+          "@type": "Person",
+          "name": "Charith Mendis"
+        }
+      ],
+      "datePublished": "2025",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "International Conference on Machine Learning (ICML)"
+      },
+      "url": "https://arxiv.org/abs/2506.00424"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Automated Data Selection for Efficient Cost Model Training to Optimize Sparse Matrix Kernels on Emerging Hardware Accelerators",
+      "name": "Automated Data Selection for Efficient Cost Model Training to Optimize Sparse Matrix Kernels on Emerging Hardware Accelerators",
+      "author": [
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Gerasimos Gerogiannis"
+        },
+        {
+          "@type": "Person",
+          "name": "Damitha Lenadora"
+        },
+        {
+          "@type": "Person",
+          "name": "Charles Block"
+        },
+        {
+          "@type": "Person",
+          "name": "Josep Torrellas"
+        },
+        {
+          "@type": "Person",
+          "name": "Charith Mendis"
+        }
+      ],
+      "datePublished": "2025",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Exploration in AI Today (EXAIT) Workshop at ICML 2025"
+      },
+      "url": "https://openreview.net/forum?id=GdKc5XcO9e"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Building Interpretable Predictive Models with Context-aware Evolutionary Learning",
+      "name": "Building Interpretable Predictive Models with Context-aware Evolutionary Learning",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Binh Tran"
+        },
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Su Nguyen"
+        },
+        {
+          "@type": "Person",
+          "name": "Damminda Alahakoon"
+        }
+      ],
+      "datePublished": "2023",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Applied Soft Computing"
+      },
+      "url": "https://doi.org/10.1016/j.asoc.2022.109854",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1016/j.asoc.2022.109854"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Eavesdropping Attack Detection using Machine Learning in Network-on-Chip Architectures",
+      "name": "Eavesdropping Attack Detection using Machine Learning in Network-on-Chip Architectures",
+      "author": [
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Subodha Charles"
+        },
+        {
+          "@type": "Person",
+          "name": "Sapumal Ahangama"
+        },
+        {
+          "@type": "Person",
+          "name": "Prabhat Mishra"
+        }
+      ],
+      "datePublished": "2022",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "IEEE Design & Test"
+      },
+      "url": "https://doi.org/10.1109/MDAT.2022.3202995",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1109/MDAT.2022.3202995"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Denial-of-Service Attack Detection using Machine Learning in Network-on-Chip Architectures",
+      "name": "Denial-of-Service Attack Detection using Machine Learning in Network-on-Chip Architectures",
+      "author": [
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Subodha Charles"
+        },
+        {
+          "@type": "Person",
+          "name": "Prabhat Mishra"
+        }
+      ],
+      "datePublished": "2021",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "IEEE/ACM International Symposium on Networks-on-Chip (NOCS)"
+      },
+      "url": "https://doi.org/10.1145/3479876.3481589",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1145/3479876.3481589"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Hardware-Assisted Malware Detection using Machine Learning",
+      "name": "Hardware-Assisted Malware Detection using Machine Learning",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Zhixin Pan"
+        },
+        {
+          "@type": "Person",
+          "name": "Jennifer Sheldon"
+        },
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Subodha Charles"
+        },
+        {
+          "@type": "Person",
+          "name": "Prabhat Mishra"
+        }
+      ],
+      "datePublished": "2021",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Design, Automation & Test in Europe Conference (DATE)"
+      },
+      "url": "https://doi.org/10.23919/DATE51398.2021.9474050",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.23919/DATE51398.2021.9474050"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Network-on-Chip Attack Detection using Machine Learning",
+      "name": "Network-on-Chip Attack Detection using Machine Learning",
+      "author": [
+        {
+          "@id": "https://chamika2.web.illinois.edu/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Subodha Charles"
+        },
+        {
+          "@type": "Person",
+          "name": "Prabhat Mishra"
+        }
+      ],
+      "datePublished": "2021",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Network-on-Chip Security and Privacy"
+      },
+      "url": "https://doi.org/10.1007/978-3-030-69131-8_10",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1007/978-3-030-69131-8_10"
+      }
     }
+  ]
+}
     </script>
-
-    <!-- Stylesheet -->
-    <link rel="alternate" hreflang="en" href="https://chamika.net/" />
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
   </head>
 
   <body>
-    <!-- Breadcrumb Navigation for SEO -->
-    <nav aria-label="Breadcrumb" style="max-width:800px;margin:20px auto;padding:0 20px;">
-      <ol style="list-style:none;padding:0;margin:0;font-size:14px;color:#666;">
-        <li style="display:inline;"><a href="https://chamika.net/" style="color:#1772d0;text-decoration:none;">Home</a></li>
-        <li style="display:inline;margin:0 8px;">›</li>
-        <li style="display:inline;color:#333;">Research</li>
-      </ol>
+    <a class="skip" href="#main">Skip to content</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#news">News</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#mentoring">Mentoring</a></li>
+        <li><a href="#service">Talks</a></li>
+      </ul>
+      <button id="theme" type="button" hidden>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></svg>
+      </button>
     </nav>
-    
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <h1 class="name" style="text-align: center;">
-                  Chamika Sudusinghe
-                </h1>
-                <p style="text-align: justify;">Chamika is a Ph.D. student in the <a href="https://adapt.cs.illinois.edu/" target="_blank" rel="noopener noreferrer">ADAPT@Illinois</a> research group, advised by <a href="https://charithmendis.com/" target="_blank" rel="noopener noreferrer">Prof. Charith Mendis</a>. 
-                  Chamika is broadly interested in Compilers, Computer Architecture, Deep Learning and Performance Optimization. 
-                  His current research focuses on building data-driven cost models that guide compiler decisions across heterogeneous hardware platforms and diverse workloads.
-                  <!-- His current research is focused on developing data-driven techniques to accelerate systems (ML for Systems) and designing high-performance infrastructures that efficiently support complex machine learning workloads (Systems for ML). -->
-                </p>
-                <p>
-                  Chamika has been recognized with several prestigious honors, including the 
-                  <a href="https://www.nsfgrfp.org/">NSF Graduate Research Fellowship (NSF-GRFP)</a>,  
-                  the <a href="https://www.computer.org/volunteering/awards/scholarships/larson"> Lance Stafford Larson Award</a>, 
-                  the <a href="https://www.computer.org/volunteering/awards/scholarships/upe-student-award"> Upsilon Pi Epsilon Honor Society Award</a>, 
-                  the <a href="https://www.computer.org/volunteering/awards/scholarships/merwin"> Richard E. Merwin Scholarship</a>, and the 
-                  the <a href="https://cssl.lk/national-cssl-ict-awards/"> ICT Student of the Year Award (2022)</a>.
-                </p>
-                <p style="text-align: justify;">
-                  Before joining UIUC, Chamika conducted collaborative research with the 
-                  <a href="https://www.cise.ufl.edu/research/cad/people.html" target="_blank" rel="noopener noreferrer">Embedded Systems Lab</a> at the University of Florida, working with 
-                  <a href="https://www.cise.ufl.edu/~prabhat/" target="_blank" rel="noopener noreferrer">Prof. Prabhat Mishra</a>, and with the 
-                  <a href="https://www.latrobe.edu.au/cdac" target="_blank" rel="noopener noreferrer">Centre for Data Analytics and Cognition (CDAC)</a> at La Trobe University, under the guidance of 
-                  <a href="https://scholars.latrobe.edu.au/dalahakoon" target="_blank" rel="noopener noreferrer">Prof. Damminda Alahakoon</a>. He also worked at 
-                  <a href="https://wso2.com/" target="_blank" rel="noopener noreferrer">WSO2</a>, 
-                  <a href="https://www.nethermind.io/nethermind-research/" target="_blank" rel="noopener noreferrer">Nethermind Research</a>, 
-                  <a href="https://www.liveroom.xyz/" target="_blank" rel="noopener noreferrer">LiveRoom</a>, 
-                  <a href="https://nirvanalabs.io/" target="_blank" rel="noopener noreferrer">Nirvana Labs</a>, and 
-                  <a href="https://www.aegis.studio/" target="_blank" rel="noopener noreferrer">Aegis Studio</a>.
-                </p>
-                <p style="text-align: justify;">
-                  Chamika is currently excited about a range of problems at the intersection of compilers, machine learning, and hardware systems, including:
-                </p>
-                <ul style="padding-left: 20px; margin-left: 0;">
-                  <li>Learning data-efficient cost models that generalize across architectures</li>
-                  <li>Scalable techniques for accelerating system-level optimizations using ML</li>
-                  <li>Robust compiler decisions under input sparsity and structural variation</li>
-                </ul>
-                <p style="text-align:center">
-                  <a href="mailto:chamika2@illinois.edu">Email</a> &nbsp;/&nbsp;
-                  <a href="https://drive.google.com/file/d/1T4QTYiJ9sFn_CmDDMzyq055rQ0R38WPo/view?usp=sharing">Resume</a> &nbsp;/&nbsp;
-                  <a href="data/Chamika-bio.txt">Bio</a> &nbsp;/&nbsp;
-                  <a href="https://scholar.google.com/citations?user=NxQ9V0kAAAAJ&hl=en">Google Scholar</a> &nbsp;/&nbsp;
-                  <a href="https://twitter.com/chamisudusinghe">Twitter</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/chamikasudusinghe/">Github</a>
-                </p>
-                <p style="text-align:center; font-size:14px;">
-                  🌐 Visit Chamika's <a href="https://chamika.net" target="_blank">personal website</a> for more.
-                </p>
-              </td>
-              <td style="padding:2.5%;width:40%;max-width:40%;background-color:transparent">
-                <a href="images/chamika.jpeg" target="_blank" rel="noopener noreferrer">
-                  <img style="width:100%;max-width:100%;object-fit:cover;border-radius: 50%;" alt="Chamika Sudusinghe - UIUC Ph.D. Student in Compilers and Machine Learning" src="images/chamika.jpeg" class="hoverZoomLink" loading="lazy">
-                </a>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:5px;width:100%;vertical-align:middle">
-                  <h2><b>Recent News</b></h2>
-                  <ul style="padding-left: 30px; margin-left: 0;">
-                    <li><strong>August, 2025:</strong> Our work on "<b>"Graph Neural Network Acceleration"</b> was accepted to <a href="https://2025.splashcon.org/track/OOPSLA" target="_blank" rel="noopener noreferrer"><em>SPLASH OOPSLA 2025</em></a>!</li>
-                    <li><strong>June, 2025:</strong> Our work on "<b>"Automated Data Selection"</b> was accepted to <a href="https://exait-workshop.github.io/" target="_blank" rel="noopener noreferrer"><em>EXAIT@ICML 2025</em></a>!</li>
-                    <li><strong>May, 2025:</strong> Our paper "<b>COGNATE"</b> was accepted to <a href="https://icml.cc" target="_blank" rel="noopener noreferrer"><em>ICML 2025</em></a>!</li>
-                    <li><strong>January, 2025:</strong> Delivered a guest talk on "ML for Compilers" at University of Moratuwa.</li>
-                    <li><strong>April, 2024:</strong> Received the NSF Graduate Student Fellowship (NSF-GRFP).</li>
-                  </ul>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:5px;width:100%;vertical-align:middle">
-                  <h2><b>Research</b></h2>
-                  <p style="text-align: justify; margin-bottom: 20px;">
-                    Chamika's research focuses on the intersection of <strong>compilers</strong>, <strong>machine learning</strong>, and <strong>hardware systems</strong>. 
-                    Key research work include: <strong>data-driven cost models</strong>, <strong>sparse tensor acceleration</strong>, <strong>machine learning for compiler optimization</strong>, 
-                    <strong>network-on-chip security</strong>, and <strong>hardware-assisted machine learning</strong>.
-                  </p>
-                  <p style="text-align: justify; margin-bottom: 20px;">
-                    A selected representative publications are <span class="highlight">highlighted</span>.
-                  </p>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/research/cognate.png" alt="COGNATE paper on sparse tensor acceleration" width="160" height="160" loading="lazy">
-                </td>
-                <td class="highlight-paper" style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://arxiv.org/abs/2506.00424" target="_blank" rel="noopener noreferrer">
-                    <span class="papertitle">COGNATE: Acceleration of Sparse Tensor Programs on Emerging Hardware using Transfer Learning</span>
-                    <span style="color: red; font-weight: bold;"> New!</span>
-                  </a>
-                  <br>
-                  <strong>Chamika Sudusinghe</strong>,
-                  <a href="https://gergerog.github.io/" target="_blank">Gerasimos Gerogiannis</a>,
-                  <a href="https://www.linkedin.com/in/damitha-sandeepa-lenadora" target="_blank">Damitha Lenadora</a>,
-                  <a href="https://chaseblock.com/" target="_blank">Charles Block</a>,
-                  <a href="https://iacoma.cs.uiuc.edu/josep/torrellas.html" target="_blank">Josep Torrellas</a>,
-                  <a href="https://charithmendis.com/" target="_blank">Charith Mendis</a>
-                  <br>
-                  <em>ICML</em>, 2025
-                  <br>
-                  <div class="links">
-                    <a href="https://doi.org/10.48550/arXiv.2506.00424" class="btn btn-sm uniform-button" role="button" target="_blank">DOI &#8599;</a>
-                    <a href="https://arxiv.org/abs/2506.00424" class="btn btn-sm uniform-button" role="button" target="_blank">PDF &#8599;</a>
-                    <a href="#" class="btn btn-sm uniform-button" role="button" target="_blank">Video &#8599;</a>
-                    <a href="#" class="btn btn-sm uniform-button" role="button" target="_blank">Code &#8599;</a>
-                  </div>
-                  <details class="abstract-content"><summary>Abstract</summary>
-                  <p style="text-align: justify;">
-                    Exploiting feature homogeneity while mitigating hardware heterogeneity to efficiently fine-tune cost models for sparse tensor programs on emerging platforms.
-                  </p>
-                  </details>
-                </td>
-              </tr>
-            
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/research/cela.jpeg" alt="CELA paper on interpretable predictive models" width="160" height="160" loading="lazy">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://dl.acm.org/doi/abs/10.1016/j.asoc.2022.109854" target="_blank" rel="noopener noreferrer">
-                    <span class="papertitle">Building Interpretable Predictive Models with Context-aware Evolutionary Learning</span>
-                  </a>
-                  <br>
-                  <a href="https://scholars.latrobe.edu.au/b2tran" target="_blank" rel="noopener noreferrer">Binh Tran</a>,
-                  <strong>Chamika Sudusinghe</strong>,
-                  <a href="https://www.rmit.edu.au/contact/staff-contacts/academic-staff/n/nguyen-dr-su" target="_blank" rel="noopener noreferrer">Su Nguyen</a>,
-                  <a href="https://scholars.latrobe.edu.au/dalahakoon" target="_blank" rel="noopener noreferrer">Damminda Alahakoon</a>
-                  <br>
-                  <em>Applied Soft Computing</em>, 2023 (Vol. 132)
-                  <br>
-                  <div class="links">
-                    <a href="https://doi.org/10.1016/j.asoc.2022.10985" class="btn btn-sm uniform-button" role="button" target="_blank">DOI &#8599;</a>
-                    <a href="https://dl.acm.org/doi/abs/10.1016/j.asoc.2022.109854" class="btn btn-sm uniform-button" role="button" target="_blank">PDF &#8599;</a>
-                  </div>
-                  <details class="abstract-content"><summary>Abstract</summary>
-                  <p style="text-align: justify;">
-                    Building interpretable predictive models by leveraging unsupervised context extraction to improve both accuracy and interpretability on complex datasets.
-                  </p>
-                  </details>
-                </td>
-              </tr>
-              
-              
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/research/eaves.jpeg" alt="Eavesdropping attack detection paper thumbnail" width="160" height="160" loading="lazy">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://www.cise.ufl.edu/research/cad/Publications/nocs22.pdf" target="_blank" rel="noopener noreferrer">
-                    <span class="papertitle">Eavesdropping Attack Detection using Machine Learning in Network-on-Chip Architectures</span>
-                  </a>
-                  <br>
-                  <strong>Chamika Sudusinghe</strong>,
-                  <a href="https://www.subodhacharles.net/" target="_blank" rel="noopener noreferrer">Subodha Charles</a>,
-                  <a href="https://lk.linkedin.com/in/zapumal" target="_blank" rel="noopener noreferrer">Sapumal Ahangama</a>,
-                  <a href="https://www.cise.ufl.edu/~prabhat/" target="_blank" rel="noopener noreferrer">Prabhat Mishra</a>
-                  <br>
-                  <em>IEEE Design & Test</em>, 2022
-                  <br>
-                  <div class="links">
-                    <a href="https://doi.org/10.1109/MDAT.2022.3202995" class="btn btn-sm uniform-button" role="button" target="_blank">DOI &#8599;</a>
-                    <a href="https://www.cise.ufl.edu/research/cad/Publications/nocs22.pdf" class="btn btn-sm uniform-button" role="button" target="_blank">PDF &#8599;</a>
-                  </div>
-                  <details class="abstract-content"><summary>Abstract</summary>
-                  <p>
-                    Detecting eavesdropping attacks in network-on-chip architectures, achieving high accuracy with minimal runtime overhead through offline training and collective decision-making.
-                  </p>
-                  </details>
-                </td>
-              </tr>
 
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/research/dos.jpeg" alt="DOS attack detection paper thumbnail" width="160" height="160" loading="lazy">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://dl.acm.org/doi/10.1145/3479876.3481589" target="_blank" rel="noopener noreferrer">
-                    <span class="papertitle">Denial-of-Service Attack Detection using Machine Learning in Network-on-Chip Architectures</span>
-                  </a>
-                  <br>
-                  <strong>Chamika Sudusinghe</strong>,
-                  <a href="https://www.subodhacharles.net/" target="_blank" rel="noopener noreferrer">Subodha Charles</a>,
-                  <a href="https://www.cise.ufl.edu/~prabhat/" target="_blank" rel="noopener noreferrer">Prabhat Mishra</a>
-                  <br>
-                  <em>NOCS</em>, 2021
-                  <br>
-                  <div class="links">
-                    <a href="https://doi.org/10.1145/3479876.3481589" class="btn btn-sm uniform-button" role="button" target="_blank">DOI &#8599;</a>
-                    <a href="https://dl.acm.org/doi/10.1145/3479876.3481589" class="btn btn-sm uniform-button" role="button" target="_blank">PDF &#8599;</a>
-                    <a href="https://github.com/chamikasudusinghe/nocml" class="btn btn-sm uniform-button" role="button" target="_blank">Code &#8599;</a>
-                  </div>
-                  <details class="abstract-content"><summary>Abstract</summary>
-                  <p>
-                    Detecting denial-of-service attacks in network-on-chip architectures, achieving high accuracy with minimal overhead even under diverse and unpredictable traffic conditions.
-                  </p>
-                  </details>
-                </td>
-              </tr>
+    <main id="main">
+      <header class="intro">
+        <img src="images/chamika.jpeg" width="480" height="480" alt="Portrait of Chamika Sudusinghe">
+        <div>
+          <h1>Chamika Sudusinghe</h1>
+          <p class="role">Ph.D. student in Computer Science, University of Illinois Urbana-Champaign</p>
+          <ul class="contact">
+            <li><a href="https://scholar.google.com/citations?user=NxQ9V0kAAAAJ&amp;hl=en">Google Scholar</a></li>
+            <li><a href="https://drive.google.com/file/d/1T4QTYiJ9sFn_CmDDMzyq055rQ0R38WPo/view?usp=sharing">Resume</a></li>
+            <li><a href="https://www.linkedin.com/in/chamikasudusinghe">LinkedIn</a></li>
+            <li><a href="data/Chamika-bio.txt">Short Bio</a></li>
+            <li><a href="https://chamikasudusinghe.github.io/">Personal Site</a></li>
+          </ul>
+        </div>
+      </header>
 
+      <section class="bio" aria-label="Biography">
+        <p>Chamika is a Ph.D. student in the <a href="https://adapt.cs.illinois.edu/">ADAPT@Illinois</a> research group, advised by <a href="https://charithmendis.com/">Prof. Charith Mendis</a>. Chamika works at the intersection of compilers, machine learning, and computer architecture, building data-driven cost models that guide compiler decisions across different hardware platforms and workloads. Chamika is an NSF Graduate Research Fellow.</p>
+        <p>Current interests include:</p>
+        <ul>
+          <li>Data-efficient cost models that generalize across architectures</li>
+          <li>Scalable, learning-based techniques for system-level optimization</li>
+          <li>Robust compiler decisions under input sparsity and structural variation</li>
+        </ul>
+        <p>In summer 2026, Chamika was a graduate research intern at Qualcomm. Before UIUC, Chamika studied at the University of Moratuwa, worked at WSO2, and did research with groups at the University of Florida and La Trobe University.</p>
+        <p class="where"><strong>Where to find Chamika:</strong> Room 4111, Siebel Center for Computer Science<br>201 N. Goodwin Ave., Urbana, IL 61801<br><strong>Email:</strong> chamika2 (at) illinois.edu</p>
+      </section>
 
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/research/malware.jpeg" alt="Hardware-assisted malware detection paper thumbnail" width="160" height="160" loading="lazy">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://www.cise.ufl.edu/research/cad/Publications/date21malware.pdf" target="_blank" rel="noopener noreferrer">
-                    <span class="papertitle">Hardware-Assisted Malware Detection using Machine Learning</span>
-                  </a>
-                  <br>
-                  <a href="https://eng.famu.fsu.edu/ece/people/pan" target="_blank" rel="noopener noreferrer">Zhixin Pan</a>,
-                  <a href="https://www.cise.ufl.edu/~jsheldon/" target="_blank" rel="noopener noreferrer">Jennifer Sheldon</a>,
-                  <strong>Chamika Sudusinghe</strong>,
-                  <a href="https://www.subodhacharles.net/" target="_blank" rel="noopener noreferrer">Subodha Charles</a>,
-                  <a href="https://www.cise.ufl.edu/~prabhat/" target="_blank" rel="noopener noreferrer">Prabhat Mishra</a>
-                  <br>
-                  <em>DATE</em>, 2021
-                  <br>
-                  <div class="links">
-                    <a href="https://doi.org/10.23919/DATE51398.2021.9474050" class="btn btn-sm uniform-button" role="button" target="_blank">DOI &#8599;</a>
-                    <a href="https://www.cise.ufl.edu/research/cad/Publications/date21malware.pdf" class="btn btn-sm uniform-button" role="button" target="_blank">PDF &#8599;</a>
-                  </div>
-                  <details class="abstract-content"><summary>Abstract</summary>
-                  <p>
-                    Leveraging low-level hardware signals such as performance counters and on-chip network traffic, offering faster and more resilient detection than traditional software-based methods.
-                  </p>
-                  </details>
-                </td>
-              </tr>
+      <section id="news" aria-labelledby="news-title">
+        <h2 id="news-title">News</h2>
+        <ul class="dated">
+          <li><time datetime="2026-12">Dec 2026</time><span><b>TGCache</b> was accepted to <a href="https://www.ipdps.org/">IPDPS 2027</a>.</span></li>
+          <li><time datetime="2026-11">Nov 2026</time><span><b>COBRA</b> was accepted to <a href="https://2027.cgo.org/track/cgo-2027-papers">CGO 2027</a>.</span></li>
+          <li><time datetime="2026-05">May 2026</time><span>Started a summer internship at <a href="https://www.qualcomm.com/developer/software/snapdragon-llvm-compiler">Qualcomm</a>, working on the Hexagon MLIR compiler.</span></li>
+          <li><time datetime="2025-12">Dec 2025</time><span>Received the <a href="https://students.ieee.org/student-opportunities/sac-awards-programs/award-results/">IEEE Larry K. Wilson Regional Student Activities Award</a>.</span></li>
+          <li><time datetime="2025-11">Nov 2025</time><span>Received the <a href="https://ieeeusa.org/2025-ieee-usa-awards-honor-engineering-leaders/">IEEE-USA George F. McClure Citation of Honor</a> and the <a href="https://mga.ieee.org/awards/recipients">IEEE MGA Young Professionals Achievement Award</a>.</span></li>
+          <li><time datetime="2025-10">Oct 2025</time><span>Received the <a href="https://r4.ieee.org/committees/awards">IEEE Region 4 Young Professional Achievement Award</a>.</span></li>
+        </ul>
+        <details class="older">
+          <summary>Show older news</summary>
+          <ul class="dated">
+            <li><time datetime="2025-08">Aug 2025</time><span><b>GALA</b> was accepted to <a href="https://2025.splashcon.org/track/OOPSLA">OOPSLA 2025</a>.</span></li>
+            <li><time datetime="2025-06">Jun 2025</time><span><b>Automated Data Selection</b> was accepted to the <a href="https://exait-workshop.github.io/">EXAIT workshop</a> at ICML 2025.</span></li>
+            <li><time datetime="2025-05">May 2025</time><span><b>COGNATE</b> was accepted to <a href="https://icml.cc/virtual/2025/poster/45943">ICML 2025</a>.</span></li>
+            <li><time datetime="2024-04">Apr 2024</time><span>Received the <a href="https://siebelschool.illinois.edu/news/2024-NSF-GRFP">NSF Graduate Research Fellowship</a>.</span></li>
+          </ul>
+        </details>
+      </section>
 
+      <section id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Publications</h2>
+          <h3>2027</h3>
+          <ul class="papers">
+            <li class="paper">
+              <h4>TGCache: Reducing Data Movement for Large-Scale Temporal GNN Training</h4>
+              <p class="authors">Wanyu&nbsp;Zhao, Yuhao&nbsp;Ge, <strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://charithmendis.com/">Charith&nbsp;Mendis</a></p>
+              <p><span class="venue">IPDPS 2027</span></p>
+            </li>
+            <li class="paper">
+              <h4>COBRA: Automatically Exploring the Performance-Precision Tradeoff in 16-bit Floating-point Sparse Matrix-Matrix Multiplication in GPUs</h4>
+              <p class="authors"><a href="https://www.linkedin.com/in/damitha-sandeepa-lenadora">Damitha&nbsp;Lenadora</a>, Taeksang&nbsp;Kim, Nikhil&nbsp;Jayakumar, <strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://charithmendis.com/">Charith&nbsp;Mendis</a></p>
+              <p><span class="venue">CGO 2027</span></p>
+            </li>
+          </ul>
+          <h3>2026</h3>
+          <ul class="papers">
+            <li class="paper">
+              <h4>CERES: Making Equality Saturation Memory-Scalable</h4>
+              <p class="authors">Akash&nbsp;Pardeshi, Devansh&nbsp;Jain, Saatvik&nbsp;Lochan, Mihir&nbsp;Tandon, Marco&nbsp;Frigo, <strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://www.linkedin.com/in/damitha-sandeepa-lenadora">Damitha&nbsp;Lenadora</a>, <a href="https://charithmendis.com/">Charith&nbsp;Mendis</a></p>
+              <p><span class="venue">EGRAPHS Workshop at PLDI 2026</span></p>
+            </li>
+          </ul>
+          <h3>2025</h3>
+          <ul class="papers">
+            <li class="paper">
+              <h4><a href="https://doi.org/10.1145/3763113">GALA: A High Performance Graph Neural Network Acceleration LAnguage and Compiler</a></h4>
+              <p class="authors"><a href="https://www.linkedin.com/in/damitha-sandeepa-lenadora">Damitha&nbsp;Lenadora</a>, Nikhil&nbsp;Jayakumar, <strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://charithmendis.com/">Charith&nbsp;Mendis</a></p>
+              <p><span class="venue">OOPSLA 2025</span> <span class="tag">Artifact available, functional, and reproduced</span></p>
+              <p class="summary">A domain-specific language and compiler that composes optimizations within and across operators to speed up GNN inference and training.</p>
+              <div class="links">
+                <a href="https://charithmendis.com/assets/pdf/25-oopsla-gala.pdf" aria-label="PDF: GALA">PDF</a>
+                <a href="https://doi.org/10.1145/3763113" aria-label="DOI: GALA">DOI</a>
+                <details><summary>BibTeX</summary><pre tabindex="0">@article{gala-oopsla2025,
+  title = {{GALA: A High Performance Graph Neural Network Acceleration LAnguage and Compiler}},
+  author = {Lenadora, Damitha and Jayakumar, Nikhil and Sudusinghe, Chamika and Mendis, Charith},
+  journal = {Proc. ACM Program. Lang.},
+  volume = {9},
+  number = {OOPSLA2},
+  articleno = {335},
+  numpages = {29},
+  year = {2025},
+  publisher = {Association for Computing Machinery},
+  doi = {10.1145/3763113}
+}</pre></details>
+              </div>
+            </li>
+            <li class="paper">
+              <h4><a href="https://arxiv.org/abs/2506.00424">COGNATE: Acceleration of Sparse Tensor Programs on Emerging Hardware using Transfer Learning</a></h4>
+              <p class="authors"><strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://gergerog.github.io/">Gerasimos&nbsp;Gerogiannis</a>, <a href="https://www.linkedin.com/in/damitha-sandeepa-lenadora">Damitha&nbsp;Lenadora</a>, <a href="https://chaseblock.com/">Charles&nbsp;Block</a>, <a href="https://iacoma.cs.uiuc.edu/josep/torrellas.html">Josep&nbsp;Torrellas</a>, <a href="https://charithmendis.com/">Charith&nbsp;Mendis</a></p>
+              <p><span class="venue">ICML 2025</span></p>
+              <p class="summary">Trains cost models on inexpensive CPU data, then fine-tunes them for new accelerators with 5% of the data that accelerator-specific models need.</p>
+              <div class="links">
+                <a href="https://charithmendis.com/assets/pdf/25-icml-cognate.pdf" aria-label="PDF: COGNATE">PDF</a>
+                <a href="https://arxiv.org/abs/2506.00424" aria-label="arXiv: COGNATE">arXiv</a>
+                <details><summary>BibTeX</summary><pre tabindex="0">@inproceedings{cognate-icml2025,
+  title = {{COGNATE: Acceleration of Sparse Tensor Programs on Emerging Hardware using Transfer Learning}},
+  author = {Sudusinghe, Chamika and Gerogiannis, Gerasimos and Lenadora, Damitha and Block, Charles and Torrellas, Josep and Mendis, Charith},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning (ICML)},
+  series = {Proceedings of Machine Learning Research},
+  volume = {267},
+  pages = {57231--57248},
+  year = {2025},
+  publisher = {PMLR}
+}</pre></details>
+              </div>
+            </li>
+            <li class="paper">
+              <h4><a href="https://openreview.net/forum?id=GdKc5XcO9e">Automated Data Selection for Efficient Cost Model Training to Optimize Sparse Matrix Kernels on Emerging Hardware Accelerators</a></h4>
+              <p class="authors"><strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://gergerog.github.io/">Gerasimos&nbsp;Gerogiannis</a>, <a href="https://www.linkedin.com/in/damitha-sandeepa-lenadora">Damitha&nbsp;Lenadora</a>, <a href="https://chaseblock.com/">Charles&nbsp;Block</a>, <a href="https://iacoma.cs.uiuc.edu/josep/torrellas.html">Josep&nbsp;Torrellas</a>, <a href="https://charithmendis.com/">Charith&nbsp;Mendis</a></p>
+              <p><span class="venue">EXAIT Workshop at ICML 2025</span></p>
+              <p class="summary">Uses exploration-aware sampling and bandit-based active learning to choose which data to collect when fine-tuning cost models.</p>
+              <div class="links">
+                <a href="https://openreview.net/forum?id=GdKc5XcO9e" aria-label="OpenReview: Automated Data Selection for Efficient Cost Model Training to Optimize Sparse Matrix Kernels on Emerging Hardware Accelerators">OpenReview</a>
+                <details><summary>BibTeX</summary><pre tabindex="0">@inproceedings{dataselection-exait2025,
+  title = {{Automated Data Selection for Efficient Cost Model Training to Optimize Sparse Matrix Kernels on Emerging Hardware Accelerators}},
+  author = {Sudusinghe, Chamika and Gerogiannis, Gerasimos and Lenadora, Damitha and Block, Charles and Torrellas, Josep and Mendis, Charith},
+  booktitle = {Exploration in AI Today (EXAIT) Workshop at ICML 2025},
+  year = {2025},
+  url = {https://openreview.net/forum?id=GdKc5XcO9e}
+}</pre></details>
+              </div>
+            </li>
+          </ul>
+          <h3>2023</h3>
+          <ul class="papers">
+            <li class="paper">
+              <h4><a href="https://doi.org/10.1016/j.asoc.2022.109854">Building Interpretable Predictive Models with Context-aware Evolutionary Learning</a></h4>
+              <p class="authors"><a href="https://scholars.latrobe.edu.au/b2tran">Binh&nbsp;Tran</a>, <strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://www.rmit.edu.au/contact/staff-contacts/academic-staff/n/nguyen-dr-su">Su&nbsp;Nguyen</a>, <a href="https://scholars.latrobe.edu.au/dalahakoon">Damminda&nbsp;Alahakoon</a></p>
+              <p><span class="venue">Applied Soft Computing, 2023</span></p>
+              <p class="summary">Uses unsupervised context extraction to improve both accuracy and interpretability on complex datasets.</p>
+              <div class="links">
+                <a href="https://doi.org/10.1016/j.asoc.2022.109854" aria-label="DOI: Building Interpretable Predictive Models with Context-aware Evolutionary Learning">DOI</a>
+                <details><summary>BibTeX</summary><pre tabindex="0">@article{cela-asoc2023,
+  title = {{Building Interpretable Predictive Models with Context-aware Evolutionary Learning}},
+  author = {Tran, Binh and Sudusinghe, Chamika and Nguyen, Su and Alahakoon, Damminda},
+  journal = {Applied Soft Computing},
+  volume = {132},
+  pages = {109854},
+  year = {2023},
+  doi = {10.1016/j.asoc.2022.109854}
+}</pre></details>
+              </div>
+            </li>
+          </ul>
+          <h3>2022</h3>
+          <ul class="papers">
+            <li class="paper">
+              <h4><a href="https://doi.org/10.1109/MDAT.2022.3202995">Eavesdropping Attack Detection using Machine Learning in Network-on-Chip Architectures</a></h4>
+              <p class="authors"><strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://www.subodhacharles.net/">Subodha&nbsp;Charles</a>, <a href="https://lk.linkedin.com/in/zapumal">Sapumal&nbsp;Ahangama</a>, <a href="https://www.cise.ufl.edu/~prabhat/">Prabhat&nbsp;Mishra</a></p>
+              <p><span class="venue">IEEE Design &amp; Test, 2022 (presented at NOCS 2022)</span></p>
+              <p class="summary">Detects eavesdropping on the on-chip network with little runtime overhead, using offline training and collective decision-making.</p>
+              <div class="links">
+                <a href="https://www.cise.ufl.edu/research/cad/Publications/nocs22.pdf" aria-label="PDF: Eavesdropping Attack Detection using Machine Learning in Network-on-Chip Architectures">PDF</a>
+                <a href="https://doi.org/10.1109/MDAT.2022.3202995" aria-label="DOI: Eavesdropping Attack Detection using Machine Learning in Network-on-Chip Architectures">DOI</a>
+                <details><summary>BibTeX</summary><pre tabindex="0">@article{eavesdropping-dt2022,
+  title = {{Eavesdropping Attack Detection using Machine Learning in Network-on-Chip Architectures}},
+  author = {Sudusinghe, Chamika and Charles, Subodha and Ahangama, Sapumal and Mishra, Prabhat},
+  journal = {IEEE Design \&amp; Test},
+  volume = {39},
+  number = {6},
+  pages = {28--38},
+  year = {2022},
+  doi = {10.1109/MDAT.2022.3202995}
+}</pre></details>
+              </div>
+            </li>
+          </ul>
+          <h3>2021</h3>
+          <ul class="papers">
+            <li class="paper">
+              <h4><a href="https://doi.org/10.1145/3479876.3481589">Denial-of-Service Attack Detection using Machine Learning in Network-on-Chip Architectures</a></h4>
+              <p class="authors"><strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://www.subodhacharles.net/">Subodha&nbsp;Charles</a>, <a href="https://www.cise.ufl.edu/~prabhat/">Prabhat&nbsp;Mishra</a></p>
+              <p><span class="venue">NOCS 2021</span></p>
+              <p class="summary">Detects denial-of-service attacks accurately, even under diverse and unpredictable traffic.</p>
+              <div class="links">
+                <a href="https://doi.org/10.1145/3479876.3481589" aria-label="DOI: Denial-of-Service Attack Detection using Machine Learning in Network-on-Chip Architectures">DOI</a>
+                <a href="https://github.com/chamikasudusinghe/nocml" aria-label="Code: Denial-of-Service Attack Detection using Machine Learning in Network-on-Chip Architectures">Code</a>
+                <details><summary>BibTeX</summary><pre tabindex="0">@inproceedings{dos-nocs2021,
+  title = {{Denial-of-Service Attack Detection using Machine Learning in Network-on-Chip Architectures}},
+  author = {Sudusinghe, Chamika and Charles, Subodha and Mishra, Prabhat},
+  booktitle = {Proceedings of the 15th IEEE/ACM International Symposium on Networks-on-Chip (NOCS)},
+  pages = {35--40},
+  year = {2021},
+  publisher = {ACM},
+  doi = {10.1145/3479876.3481589}
+}</pre></details>
+              </div>
+            </li>
+            <li class="paper">
+              <h4><a href="https://doi.org/10.23919/DATE51398.2021.9474050">Hardware-Assisted Malware Detection using Machine Learning</a></h4>
+              <p class="authors"><a href="https://eng.famu.fsu.edu/ece/people/pan">Zhixin&nbsp;Pan</a>, <a href="https://www.cise.ufl.edu/~jsheldon/">Jennifer&nbsp;Sheldon</a>, <strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://www.subodhacharles.net/">Subodha&nbsp;Charles</a>, <a href="https://www.cise.ufl.edu/~prabhat/">Prabhat&nbsp;Mishra</a></p>
+              <p><span class="venue">DATE 2021</span></p>
+              <p class="summary">Uses hardware signals such as performance counters and on-chip network traffic to detect malware.</p>
+              <div class="links">
+                <a href="https://www.cise.ufl.edu/research/cad/Publications/date21malware.pdf" aria-label="PDF: Hardware-Assisted Malware Detection using Machine Learning">PDF</a>
+                <a href="https://doi.org/10.23919/DATE51398.2021.9474050" aria-label="DOI: Hardware-Assisted Malware Detection using Machine Learning">DOI</a>
+                <details><summary>BibTeX</summary><pre tabindex="0">@inproceedings{malware-date2021,
+  title = {{Hardware-Assisted Malware Detection using Machine Learning}},
+  author = {Pan, Zhixin and Sheldon, Jennifer and Sudusinghe, Chamika and Charles, Subodha and Mishra, Prabhat},
+  booktitle = {Design, Automation \&amp; Test in Europe Conference \&amp; Exhibition (DATE)},
+  pages = {1775--1780},
+  year = {2021},
+  doi = {10.23919/DATE51398.2021.9474050}
+}</pre></details>
+              </div>
+            </li>
+            <li class="paper">
+              <h4><a href="https://doi.org/10.1007/978-3-030-69131-8_10">Network-on-Chip Attack Detection using Machine Learning</a></h4>
+              <p class="authors"><strong>Chamika&nbsp;Sudusinghe</strong>, <a href="https://www.subodhacharles.net/">Subodha&nbsp;Charles</a>, <a href="https://www.cise.ufl.edu/~prabhat/">Prabhat&nbsp;Mishra</a></p>
+              <p><span class="venue">Book chapter, Network-on-Chip Security and Privacy, Springer, 2021</span></p>
+              <div class="links">
+                <a href="https://doi.org/10.1007/978-3-030-69131-8_10" aria-label="DOI: Network-on-Chip Attack Detection using Machine Learning">DOI</a>
+                <a href="https://github.com/chamikasudusinghe/nocml" aria-label="Code: Network-on-Chip Attack Detection using Machine Learning">Code</a>
+                <details><summary>BibTeX</summary><pre tabindex="0">@incollection{nocml-springer2021,
+  title = {{Network-on-Chip Attack Detection using Machine Learning}},
+  author = {Sudusinghe, Chamika and Charles, Subodha and Mishra, Prabhat},
+  booktitle = {Network-on-Chip Security and Privacy},
+  pages = {253--275},
+  year = {2021},
+  publisher = {Springer},
+  doi = {10.1007/978-3-030-69131-8_10}
+}</pre></details>
+              </div>
+            </li>
+          </ul>
+      </section>
 
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/research/nocml.jpeg" alt="NoCML attack detection tool paper thumbnail" width="160" height="160" loading="lazy">
-                </td>
-                <td style="padding:20px;width:75%;vertical-align:middle">
-                  <a href="https://link.springer.com/chapter/10.1007/978-3-030-69131-8_10" target="_blank" rel="noopener noreferrer">
-                    <span class="papertitle">Network-on-Chip Attack Detection using Machine Learning</span>
-                  </a>
-                  <br>
-                  <strong>Chamika Sudusinghe</strong>,
-                  <a href="https://www.subodhacharles.net/" target="_blank" rel="noopener noreferrer">Subodha Charles</a>,
-                  <a href="https://www.cise.ufl.edu/~prabhat/" target="_blank" rel="noopener noreferrer">Prabhat Mishra</a>
-                  <br>
-                  <em>Springer Book on Network-on-Chip Security and Privacy</em>, 2021
-                  <br>
-                  <div class="links">
-                    <a href="https://doi.org/10.1007/978-3-030-69131-8_10" class="btn btn-sm uniform-button" role="button" target="_blank">DOI &#8599;</a>
-                    <a href="https://link.springer.com/chapter/10.1007/978-3-030-69131-8_10" class="btn btn-sm uniform-button" role="button" target="_blank">PDF &#8599;</a>
-                    <a href="https://github.com/chamikasudusinghe/nocml" class="btn btn-sm uniform-button" role="button" target="_blank">Code &#8599;</a>
-                  </div>
-                  <details class="abstract-content"><summary>Abstract</summary>
-                  <p>
-                    Detecting denial-of-service attacks in network-on-chip architectures, offering robust detection even under dynamic and unpredictable traffic conditions.
-                  </p>
-                  </details>
-                </td>
-              </tr>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin:auto;">
-            <tbody>
-              <tr>
-                <td style="padding:5px;width:100%;vertical-align:middle">
-                  <h2><b>Talks and Service</b></h2>
-                  <ul style="padding-left: 30px; margin-left: 0;">
-                    <li><strong>May, 2025:</strong> Launched IEEE Systems Council's <a href="https://ieeesystemscouncil.org/activities/young-professionals-and-student-members/early-career-speakers" target="_blank"><strong> Early Career Speakers Program (ECSP)</strong></a></li>
-                    <li><strong>March, 2025:</strong> Launched <a href="https://students.ieee.org/elevate" target="_blank"><strong>IEEE ELEVATE</strong></a>, an initiative for student project engagements</li>
-                    <li><strong>January, 2025:</strong> Guest talk on "ML for Compilers", University of Moratuwa</li>
-                    <li><strong>April, 2024:</strong> Joined the <a href="https://ai.ieee.org" target="_blank"><strong> IEEE AI Coalition</strong></a></li>
-                  </ul>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-            </tbody>
-          </table>
-          
-          <!-- <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-            <tbody>
-              <tr>
-                <td>
-                  <h2>Miscellanea</h2>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-          <table width="100%" align="center" border="0" cellpadding="20">
-            <tbody>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle"><img src="images/cvf.jpg"></td>
-                <td width="75%" valign="center">
-                  <a href="https://cvpr2023.thecvf.com/Conferences/2023/Organizers">Reviewer, ICLR 2025</a>
-                 <br>
-                  <a href="https://cvpr2022.thecvf.com/area-chairs">Area Chair, CVPR 2022</a>
-                </td>
-              </tr>
-              <tr>
-                <td style="padding:20px;width:25%;vertical-align:middle">
-                  <img src="images/cs188.jpg" alt="cs188">
-                </td>
-                <td width="75%" valign="center">
-                  <a href="http://inst.eecs.berkeley.edu/~cs188/sp11/announcements.html">Graduate Student Instructor, CS188 Spring 2011</a>
-                  <br>
-                  <a href="http://inst.eecs.berkeley.edu/~cs188/fa10/announcements.html">Graduate Student Instructor, CS188 Fall 2010</a>
-                  <br>
-                  <a href="http://aima.cs.berkeley.edu/">Figures, "Artificial Intelligence: A Modern Approach", 3rd Edition</a>
-                </td>
-              </tr>
-              <tr>
-                </td>
-                <td width="75%" valign="middle">
-                  <a href="https://arxiv.org/abs/2112.11687">Squareplus: A Softplus-Like Algebraic Rectifier</a>
-                  <br>
-                  <a href="https://arxiv.org/abs/2010.09714">A Convenient Generalization of Schlick's Bias and Gain Functions</a>
-                  <br>
-                </td>
-              </tr> 
-            </tbody>
-          </table> -->
+      <section id="awards" aria-labelledby="awards-title">
+        <h2 id="awards-title">Awards</h2>
+        <ul class="dated awards">
+          <li><span class="year">2025</span><span><b><a href="https://ieeeusa.org/2025-ieee-usa-awards-honor-engineering-leaders/">George F. McClure Citation of Honor</a></b>, IEEE-USA.</span></li>
+          <li><span class="year">2025</span><span><b><a href="https://mga.ieee.org/awards/recipients">MGA Young Professionals Achievement Award</a></b>, IEEE.</span></li>
+          <li><span class="year">2025</span><span><b><a href="https://students.ieee.org/student-opportunities/sac-awards-programs/award-results/">Larry K. Wilson Regional Student Activities Award</a></b>, IEEE.</span></li>
+          <li><span class="year">2025</span><span><b><a href="https://r4.ieee.org/committees/awards">Young Professional Achievement Award</a></b>, IEEE Region 4.</span></li>
+          <li><span class="year">2024</span><span><b><a href="https://siebelschool.illinois.edu/news/2024-NSF-GRFP">Graduate Research Fellowship (NSF GRFP)</a></b>, National Science Foundation.</span></li>
+          <li><span class="year">2023</span><span><b><a href="https://sac.ieeer10.org/results/">Outstanding Student Volunteer Award</a></b>, IEEE Region 10.</span></li>
+          <li><span class="year">2022</span><span><b><a href="https://cssl.lk/">ICT Student of the Year</a></b>, Computer Society of Sri Lanka.</span></li>
+          <li><span class="year">2022</span><span><b><a href="https://src.acm.org/winners/2023">Second Runner-up, ACM SIGBED Student Research Competition</a></b>, ES Week.</span></li>
+          <li><span class="year">2021</span><span><b><a href="https://www.computer.org/volunteering/awards/scholarships/larson">Lance Stafford Larson Award</a></b>, IEEE Computer Society.</span></li>
+          <li><span class="year">2021</span><span><b><a href="https://www.computer.org/volunteering/awards/scholarships/upe-student-award/upe-winners">Upsilon Pi Epsilon Honor Society Award</a></b>, IEEE Computer Society.</span></li>
+          <li><span class="year">2021</span><span><b><a href="https://www.microarch.org/micro54/program/src.php">Finalist, ACM SIGMICRO Student Research Competition</a></b>, IEEE/ACM MICRO.</span></li>
+          <li><span class="year">2021</span><span><b>Outstanding Student Volunteer Award</b>, IEEE Sri Lanka.</span></li>
+          <li><span class="year">2020</span><span><b><a href="https://www.computer.org/volunteering/awards/scholarships/merwin/merwin-winners">Richard E. Merwin Scholarship</a></b>, IEEE Computer Society.</span></li>
+        </ul>
+      </section>
 
-          <!-- Footer with SEO Links -->
-          <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-            <tbody>
-              <tr style="padding:0px">
-                <td style="padding:0px">
-                  <table style="width:100%;border:0;border-spacing:0;border-collapse:separate;margin:auto;text-align:center;">
-                    <tbody>
-                      <tr>
-                        <td style="padding:20px; border-top: 1px solid #eee;">
-                          <div style="margin-bottom: 15px;">
-                            <a href="https://chamika.net/" style="margin: 0 10px; color: #1772d0; text-decoration: none;">Personal Website</a> |
-                            <a href="https://chamika2.web.illinois.edu/" style="margin: 0 10px; color: #1772d0; text-decoration: none;">UIUC Profile</a> |
-                            <a href="https://adapt.cs.illinois.edu/" style="margin: 0 10px; color: #1772d0; text-decoration: none;">ADAPT Group</a> |
-                            <a href="https://github.com/chamikasudusinghe/" style="margin: 0 10px; color: #1772d0; text-decoration: none;">GitHub</a> |
-                            <a href="https://scholar.google.com/citations?user=NxQ9V0kAAAAJ&hl=en" style="margin: 0 10px; color: #1772d0; text-decoration: none;">Google Scholar</a>
-                          </div>
-                          <p style="font-size:13px; color:#666; margin: 0;">
-                            Website design inspired by <a href="https://github.com/jonbarron/jonbarron_website" target="_blank" rel="noopener noreferrer">Jon Barron's template</a>
-                          </p>
-                        </td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </td>
-      </tr>
-    </table>
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Education &amp; Experience</h2>
+        <h3>Education</h3>
+        <ul class="dated wide">
+          <li><span class="year">Aug 2023 – Present</span><div><b>University of Illinois Urbana-Champaign (UIUC)</b><p>Ph.D. in Computer Science. Advisor: <a href="https://charithmendis.com/">Charith Mendis</a>.</p></div></li>
+          <li><span class="year">Aug 2017 – Jul 2022</span><div><b>University of Moratuwa</b>, Sri Lanka<p>B.Sc. Engineering (Hons) in Computer Science and Engineering, specializing in Integrated Computer Engineering.</p><p>Thesis: “Securing Network-on-Chip Architectures using Machine Learning”. Advisor: <a href="https://lk.linkedin.com/in/zapumal">Sapumal Ahangama</a>.</p></div></li>
+        </ul>
+        <h3>Research</h3>
+        <ul class="dated wide">
+          <li><span class="year">Aug 2023 – Present</span><div><b><a href="https://adapt.cs.illinois.edu/">ADAPT@Illinois</a></b>, University of Illinois Urbana-Champaign<p>Developing ML-based compilers that adapt to evolving workloads and hardware architectures.</p></div></li>
+          <li><span class="year">Mar 2020 – Jul 2022</span><div><b><a href="https://www.cise.ufl.edu/research/cad/index.html">Embedded Systems Lab</a></b>, University of Florida (remote)<p>Developed learning-based countermeasures to secure network-on-chip architectures from denial-of-service and eavesdropping attacks, with <a href="https://www.cise.ufl.edu/~prabhat/">Prof. Prabhat Mishra</a>.</p></div></li>
+          <li><span class="year">Oct 2020 – May 2022</span><div><b><a href="https://www.latrobe.edu.au/cdac">Centre for Data Analytics and Cognition</a></b>, La Trobe University (remote)<p>Built interpretable predictive models for large datasets using context-aware evolutionary learning, with <a href="https://scholars.latrobe.edu.au/dalahakoon">Prof. Damminda Alahakoon</a>.</p></div></li>
+        </ul>
+        <h3>Industry</h3>
+        <ul class="dated wide">
+          <li><span class="year">May 2026 – Aug 2026</span><div><b>Graduate Research Intern</b>, <a href="https://www.qualcomm.com/developer/software/snapdragon-llvm-compiler">Qualcomm</a>, Texas, USA<p>Developed ML-based compiler cost models and optimization passes in the Hexagon MLIR compiler, and improved dictionary-based code compression at the cache-line level for Qualcomm NPUs.</p></div></li>
+          <li><span class="year">May 2022 – Jul 2023</span><div><b>Software Engineer</b>, <a href="https://wso2.com/">WSO2</a>, Colombo, Sri Lanka<p>Developed and maintained a platform to build, integrate, and expose digital services as managed APIs in cloud, on-premise, and hybrid architectures.</p></div></li>
+          <li><span class="year">Jun 2021 – Sep 2021</span><div><b>Machine Learning Engineer Intern</b>, <a href="https://www.aegis.studio/">Aegis Studio</a>, Indiana, USA (remote)<p>Modeled blockchain data and developed metrics to evaluate the health and performance of NFT projects.</p></div></li>
+          <li><span class="year">Oct 2020 – Mar 2021</span><div><b>Machine Learning Engineer Intern</b>, <a href="https://www.liveroom.xyz/">LiveRoom</a>, Colombo, Sri Lanka<p>Generated alpha mattes for camera perspectives from 3D point clouds, for an automated multi-view 3D reconstruction pipeline.</p></div></li>
+        </ul>
+        <p>Chamika has also worked with <a href="https://www.nethermind.io/nethermind-research/">Nethermind Research</a> and <a href="https://nirvanalabs.io/">Nirvana Labs</a>.</p>
+      </section>
+
+      <section id="mentoring" aria-labelledby="mentoring-title">
+        <h2 id="mentoring-title">Mentoring &amp; Teaching</h2>
+        <h3>Students Mentored at UIUC</h3>
+        <ul class="dated wide">
+          <li><span class="year">Fall 2026 – Present</span><span>Wendy Yang, BS, expected 2028</span></li>
+          <li><span class="year">Fall 2026 – Present</span><span>Simon Atileh, BS, expected 2028</span></li>
+          <li><span class="year">Spring 2026 – Present</span><span>Akshay Pespunuri, BS, expected 2028</span></li>
+          <li><span class="year">Spring 2026 – Present</span><span>Bhavya Hirani, MS, expected 2027</span></li>
+          <li><span class="year">Spring 2025 – Fall 2025</span><span>Rayan Singh, MS 2026, now a software engineer at Apple</span></li>
+          <li><span class="year">Spring 2024 – Fall 2024</span><span>Emily Hsieh, BS 2026, now a software engineer at Google</span></li>
+        </ul>
+        <h3>Teaching Assistant, University of Moratuwa</h3>
+        <ul class="dated wide">
+          <li><span class="year">Spring 2022</span><span>CS3110: Machine Learning</span></li>
+          <li><span class="year">Fall 2021</span><span>CS3052: Computer Security</span></li>
+          <li><span class="year">Fall 2021</span><span>CS2042: Operating Systems</span></li>
+          <li><span class="year">Spring 2021</span><span>CS3953: Technical Writing</span></li>
+        </ul>
+      </section>
+
+      <section id="service" aria-labelledby="service-title">
+        <h2 id="service-title">Talks &amp; Service</h2>
+        <ul class="dated">
+          <li><time datetime="2026">2025–2026</time><span>Reviewer for NeurIPS 2026, ICML 2025 and 2026, and ICLR 2025.</span></li>
+          <li><time datetime="2025-05">May 2025</time><span>Launched the IEEE Systems Council <a href="https://ieeesystemscouncil.org/activities/young-professionals-and-student-members/early-career-speakers">Early Career Speakers Program</a>.</span></li>
+          <li><time datetime="2025-03">Mar 2025</time><span>Launched <a href="https://students.ieee.org/elevate/">IEEE ELEVATE</a>, a mentoring program for student projects.</span></li>
+          <li><time datetime="2025-01">Jan 2025</time><span>Guest talk, “Machine Learning for Compiler Optimization”, University of Moratuwa.</span></li>
+          <li><time datetime="2024-04">Apr 2024</time><span>Joined the <a href="https://ai.ieee.org">IEEE AI Coalition</a>.</span></li>
+          <li><time datetime="2020-08">Aug 2020</time><span>Talk, “Machine Learning for Network-on-Chip Security”, ACM Student Chapter, University of Moratuwa.</span></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Last updated <time datetime="2026-12">December 2026</time></p>
+    </footer>
+    <script>
+      const root = document.documentElement, button = document.getElementById("theme");
+      const device = matchMedia("(prefers-color-scheme: dark)");
+      const other = () => (root.dataset.theme || (device.matches ? "dark" : "light")) === "dark" ? "light" : "dark";
+      const label = () => { button.dataset.next = other(); button.title = `Switch to ${other()} theme`; button.setAttribute("aria-label", button.title); };
+      button.onclick = () => { root.dataset.theme = other(); try { localStorage.setItem("theme", root.dataset.theme); } catch {} label(); };
+      device.addEventListener("change", label);
+      addEventListener("beforeprint", () => { document.querySelector(".older").open = true; });
+      button.hidden = false; label();
+    </script>
   </body>
 </html>
