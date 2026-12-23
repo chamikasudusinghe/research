@@ -72,7 +72,7 @@ nav svg { display: block; width: 100%; height: 100%; fill: none; stroke: current
 .intro { display: flex; align-items: center; gap: 2rem; margin: 2.5rem 0 1.5rem; }
 .intro img { width: 9.5rem; height: 9.5rem; border-radius: 50%; flex: none; }
 h1 { margin: 0; font-size: 2.1rem; line-height: 1.2; letter-spacing: -.02em; }
-.role { margin: .35rem 0 .6rem; color: var(--muted); }
+.role { margin: .35rem 0 .6rem; color: var(--muted); text-wrap: balance; }
 .contact a { display: inline-block; padding: .2rem 0; }
 
 h2 { margin: 3rem 0 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); font-size: 1.4rem; line-height: 1.3; }
@@ -109,11 +109,11 @@ pre { margin: .5rem 0; padding: .9rem; overflow-x: auto; border-radius: 6px; bac
 
 footer { margin: 3.5rem 0 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
 
+#experience .dated li { margin: 1rem 0; }
 @media (max-width: 36rem) {
   .tag { margin-left: 0; }
-  .bio p:not(.where) { -webkit-hyphens: auto; hyphens: auto; } /* fewer wide gaps in justified text */
+  .bio p:not(.where) { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 8 3 3; } /* fewer wide gaps in justified text */
   .intro { flex-direction: column; gap: 1.25rem; margin-top: 1.75rem; text-align: center; }
-  .role { text-wrap: balance; }
   .contact { justify-content: center; gap: 0 .7rem; font-size: .95rem; }
   .intro img { width: 7.5rem; height: 7.5rem; }
   h1 { font-size: 1.8rem; }
