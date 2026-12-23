@@ -78,7 +78,7 @@ h1 { margin: 0; font-size: 2.1rem; line-height: 1.2; letter-spacing: -.02em; }
 h2 { margin: 3rem 0 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); font-size: 1.4rem; line-height: 1.3; }
 h3 { margin: 1.75rem 0 .75rem; color: var(--muted); font-size: 1rem; }
 .bio p { text-align: justify; }
-.bio .where { text-align: left; }
+.bio .where, .bio .where + p { text-align: left; }
 .bio ul { padding-left: 1.25rem; }
 
 .dated, .papers { margin: 0; padding: 0; list-style: none; }
@@ -111,7 +111,7 @@ footer { margin: 3.5rem 0 2rem; padding-top: 1rem; border-top: 1px solid var(--l
 
 @media (max-width: 36rem) {
   .tag { margin-left: 0; }
-  .bio p { text-align: left; } /* justified text leaves wide gaps on narrow screens */
+  .bio p:not(.where) { -webkit-hyphens: auto; hyphens: auto; } /* fewer wide gaps in justified text */
   .intro { flex-direction: column; gap: 1.25rem; margin-top: 1.75rem; text-align: center; }
   .role { text-wrap: balance; }
   .contact { justify-content: center; gap: 0 .7rem; font-size: .95rem; }
