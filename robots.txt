@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chamika2.web.illinois.edu/sitemap.xml
+Sitemap: https://chamikasudusinghe.com/sitemap.xml
